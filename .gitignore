@@ -1,0 +1,42 @@
+# -----------------------------
+# Jupyter Notebook
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Python cache / compiled files
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+env/
+.venv/
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# IDE / Editor files
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Data files (OPTIONAL)
+# Uncomment if dataset is large or proprietary
+# -----------------------------
+# data/*.csv
+# data/*.xlsx
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
